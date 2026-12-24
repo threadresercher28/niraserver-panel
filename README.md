@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📺 NiraServer Panel
+# 📺 NiraServer Panel V4
 
 ### Легковесная PHP-панель для управления IPTV-вещанием
 
